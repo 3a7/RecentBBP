@@ -21,7 +21,6 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-11-29
 No new assets.
-- HackenProof: check failed (slugs 315/333); assets from it may be missing.
 
 ### 2026-11-28
 No new assets.
