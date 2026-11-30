@@ -20,7 +20,9 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
 ### 2026-11-30
-No new assets.
+- Semrush (BB - HackerOne) — 1 Wildcard
+- TrueLayer (BB - Intigriti) — 1 domain/URL
+Total: 1 domain/URL, 1 Wildcard
 
 ### 2026-11-29
 No new assets.

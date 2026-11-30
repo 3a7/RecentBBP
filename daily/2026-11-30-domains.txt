@@ -1,0 +1,2 @@
+*.prowly.com
+mcp.truelayer.com
