@@ -1,2 +1,4 @@
 *.prowly.com
 mcp.truelayer.com
+*.regions.com
+*.sabal.com

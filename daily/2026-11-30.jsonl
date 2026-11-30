@@ -1,2 +1,4 @@
 {"asset":"*.prowly.com","type":"wildcard","program":"Semrush","handle":"semrush","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/semrush","bounty":true,"first_seen":"2026-11-30T14:51:09Z"}
 {"asset":"mcp.truelayer.com","type":"domain","program":"TrueLayer","handle":"truelayer","platform":"Intigriti","kind":"BB","url":"https://app.intigriti.com/programs/truelayer/truelayer/detail","bounty":true,"first_seen":"2026-11-30T14:51:09Z"}
+{"asset":"*.regions.com","type":"wildcard","program":"Regions Financial","handle":"regions_financial","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/regions_financial","bounty":false,"first_seen":"2026-11-30T19:50:56Z"}
+{"asset":"*.sabal.com","type":"wildcard","program":"Regions Financial","handle":"regions_financial","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/regions_financial","bounty":false,"first_seen":"2026-11-30T19:50:56Z"}

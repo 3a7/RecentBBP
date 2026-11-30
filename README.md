@@ -22,7 +22,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 ### 2026-11-30
 - Semrush (BB - HackerOne) — 1 Wildcard
 - TrueLayer (BB - Intigriti) — 1 domain/URL
-Total: 1 domain/URL, 1 Wildcard
+- Regions Financial (VDP - HackerOne) — 2 Wildcards
+Total: 1 domain/URL, 3 Wildcards
 
 ### 2026-11-29
 No new assets.
