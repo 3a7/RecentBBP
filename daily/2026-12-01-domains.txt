@@ -15,3 +15,4 @@ https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|
 playbook.liberty.deere.com
 tableauwriteback.deere.com
 https://ebctest.cybersource.com/sps/v1/seller
+apims-ec-dev.azure-api.net

@@ -18,3 +18,4 @@
 {"asset":"playbook.liberty.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-01T15:51:13Z"}
 {"asset":"tableauwriteback.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-01T16:51:17Z"}
 {"asset":"https://ebctest.cybersource.com/sps/v1/seller","type":"url","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-01T16:51:17Z"}
+{"asset":"apims-ec-dev.azure-api.net","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-01T17:50:54Z"}
