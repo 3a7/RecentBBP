@@ -20,7 +20,9 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
 ### 2026-12-01
-No new assets.
+- Storebrand Responsible Disclosure (BB - Intigriti) — 13 domains/URLs
+Total: 13 domains/URLs
+- HackenProof: check failed (slugs 266/333); assets from it may be missing.
 
 ### 2026-11-30
 - Semrush (BB - HackerOne) — 1 Wildcard
