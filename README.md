@@ -22,8 +22,9 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 ### 2026-12-01
 - Storebrand Responsible Disclosure (BB - Intigriti) — 13 domains/URLs
 - DECATHLON (BB - YesWeHack) — 1 domain/URL
-- John Deere (VDP - HackerOne) — 1 domain/URL
-Total: 15 domains/URLs
+- John Deere (VDP - HackerOne) — 2 domains/URLs
+- Visa (BB - HackerOne) — 1 domain/URL
+Total: 17 domains/URLs
 
 ### 2026-11-30
 - Semrush (BB - HackerOne) — 1 Wildcard

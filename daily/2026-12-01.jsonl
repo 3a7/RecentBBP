@@ -16,3 +16,5 @@
 {"asset":"https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)","type":"url","program":"DECATHLON","handle":"decathlon","platform":"YesWeHack","kind":"BB","url":"https://yeswehack.com/programs/decathlon","bounty":true,"first_seen":"2026-12-01T08:52:18Z"}
 {"run":"2026-12-01T08:52:18Z","platform":"HackenProof","error":"slugs 323/333"}
 {"asset":"playbook.liberty.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-01T15:51:13Z"}
+{"asset":"tableauwriteback.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-01T16:51:17Z"}
+{"asset":"https://ebctest.cybersource.com/sps/v1/seller","type":"url","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-01T16:51:17Z"}
