@@ -16,3 +16,5 @@ playbook.liberty.deere.com
 tableauwriteback.deere.com
 https://ebctest.cybersource.com/sps/v1/seller
 apims-ec-dev.azure-api.net
+cursor.com
+cursor.sh

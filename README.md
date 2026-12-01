@@ -24,7 +24,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - DECATHLON (BB - YesWeHack) — 1 domain/URL
 - John Deere (VDP - HackerOne) — 3 domains/URLs
 - Visa (BB - HackerOne) — 1 domain/URL
-Total: 18 domains/URLs
+- X / xAI (BB - HackerOne) — 2 domains/URLs
+Total: 20 domains/URLs
 
 ### 2026-11-30
 - Semrush (BB - HackerOne) — 1 Wildcard
