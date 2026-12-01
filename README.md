@@ -21,7 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-01
 - Storebrand Responsible Disclosure (BB - Intigriti) — 13 domains/URLs
-Total: 13 domains/URLs
+- DECATHLON (BB - YesWeHack) — 1 domain/URL
+Total: 14 domains/URLs
 - HackenProof: check failed (slugs 266/333); assets from it may be missing.
 
 ### 2026-11-30

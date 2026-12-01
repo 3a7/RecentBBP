@@ -3775,3 +3775,4 @@ storebrand.onbaseprod.nobly.dk
 storebrand.onbasetst.nobly.dk
 storebrand.remoteapp.onbase.nobly.dk
 storebrand.signature.api.prod.nobly.dk
+https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)

@@ -13,3 +13,5 @@
 {"asset":"storebrand.remoteapp.onbase.nobly.dk","type":"domain","program":"Storebrand Responsible Disclosure","handle":"storebrand-rd","platform":"Intigriti","kind":"BB","url":"https://app.intigriti.com/programs/spp-storebrand/storebrand-rd/detail","bounty":false,"first_seen":"2026-12-01T07:58:39Z"}
 {"asset":"storebrand.signature.api.prod.nobly.dk","type":"domain","program":"Storebrand Responsible Disclosure","handle":"storebrand-rd","platform":"Intigriti","kind":"BB","url":"https://app.intigriti.com/programs/spp-storebrand/storebrand-rd/detail","bounty":false,"first_seen":"2026-12-01T07:58:39Z"}
 {"run":"2026-12-01T07:58:39Z","platform":"HackenProof","error":"slugs 266/333"}
+{"asset":"https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)","type":"url","program":"DECATHLON","handle":"decathlon","platform":"YesWeHack","kind":"BB","url":"https://yeswehack.com/programs/decathlon","bounty":true,"first_seen":"2026-12-01T08:52:18Z"}
+{"run":"2026-12-01T08:52:18Z","platform":"HackenProof","error":"slugs 323/333"}
