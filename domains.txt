@@ -3784,3 +3784,51 @@ cursor.com
 cursor.sh
 spacexsi.com
 dncmdev.deere.com
+*.blackrock.com
+*.enerbank.com
+*.rgbk.com
+*.regionsapps.com
+ava labs warden server and blob storage endpoints (please test on testnet only)
+enclave server (please test on testnet only)
+prod bridge front end (reporting only - please test on testnet)
+prod btc bridge enclave address: avalanche
+prod btc bridge enclave address: bitcoin
+prod contract address: 1inch.e
+prod contract address: aave.e
+prod contract address: alpha.e
+prod contract address: bat.e
+prod contract address: btc.b
+prod contract address: busd.e
+prod contract address: comp.e
+prod contract address: crv.e
+prod contract address: dai.e
+prod contract address: grt.e
+prod contract address: link.e
+prod contract address: mkr.e
+prod contract address: shib.e
+prod contract address: snx.e
+prod contract address: sushi.e
+prod contract address: swap.e
+prod contract address: uma.e
+prod contract address: uni.e
+prod contract address: usdc.e
+prod contract address: usdt.e
+prod contract address: wbtc.e
+prod contract address: weth.e
+prod contract address: woo.e
+prod contract address: yfi.e
+prod contract address: zrx.e
+prod evm bridge enclave address: avalanche
+prod evm bridge enclave address: ethereum
+testnet bridge enclave address: avalanche
+testnet bridge enclave address: bitcoin
+testnet bridge enclave address: ethereum (goerli)
+testnet bridge front end for testing
+testnet contract address (subject to change): btc.b
+testnet contract address (subject to change): dai.e
+testnet contract address (subject to change): link.e
+testnet contract address (subject to change): usdc.e
+testnet contract address (subject to change): usdt.e
+testnet contract address (subject to change): wbtc.e
+testnet contract address (subject to change): weth.e
+testnet evm bridge enclave address: avalanche:
