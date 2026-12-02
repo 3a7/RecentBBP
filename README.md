@@ -21,7 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-02
 - X / xAI (BB - HackerOne) — 1 domain/URL
-Total: 1 domain/URL
+- John Deere (VDP - HackerOne) — 1 domain/URL
+Total: 2 domains/URLs
 
 ### 2026-12-01
 - Storebrand Responsible Disclosure (BB - Intigriti) — 13 domains/URLs

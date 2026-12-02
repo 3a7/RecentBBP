@@ -92,7 +92,6 @@ app.superposition.finance
 asphere.xyz
 auth.bittrex.com
 auth.cex.io
-ava labs warden server and blob storage endpoints (please test on testnet only)
 avalanche-wallet
 avalanche-wallet-sdk
 avalanchejs
@@ -122,7 +121,6 @@ docs.chainstack.com
 docs.near.org
 dubai site
 earn.cex.io
-enclave server (please test on testnet only)
 enode://ca5415059bb0e7c481bccc3704d487e1ebfb0636375dd91e6f7b0b0b013156c8bba34d37f223cdafc29364f1baabbb405243b1c9bb8abf666f5ae55a92ab030a@bootstrap.whitechain.io:30304
 exmo.com
 explorer.whitechain.io
@@ -382,36 +380,6 @@ near.org
 p2p functionality
 prime.cex.io
 pro-api.coingecko.com
-prod bridge front end (reporting only - please test on testnet)
-prod btc bridge enclave address: avalanche
-prod btc bridge enclave address: bitcoin
-prod contract address: 1inch.e
-prod contract address: aave.e
-prod contract address: alpha.e
-prod contract address: bat.e
-prod contract address: btc.b
-prod contract address: busd.e
-prod contract address: comp.e
-prod contract address: crv.e
-prod contract address: dai.e
-prod contract address: grt.e
-prod contract address: link.e
-prod contract address: mkr.e
-prod contract address: shib.e
-prod contract address: snx.e
-prod contract address: sushi.e
-prod contract address: swap.e
-prod contract address: uma.e
-prod contract address: uni.e
-prod contract address: usdc.e
-prod contract address: usdt.e
-prod contract address: wbtc.e
-prod contract address: weth.e
-prod contract address: woo.e
-prod contract address: yfi.e
-prod contract address: zrx.e
-prod evm bridge enclave address: avalanche
-prod evm bridge enclave address: ethereum
 production infrastructure
 profile.cex.io
 sapi.poloniex.com
@@ -423,18 +391,6 @@ tacsk.fuib.com
 ternoa indexer
 ternoa mainnet:
 ternoa.com eth-ternoa bridge
-testnet bridge enclave address: avalanche
-testnet bridge enclave address: bitcoin
-testnet bridge enclave address: ethereum (goerli)
-testnet bridge front end for testing
-testnet contract address (subject to change): btc.b
-testnet contract address (subject to change): dai.e
-testnet contract address (subject to change): link.e
-testnet contract address (subject to change): usdc.e
-testnet contract address (subject to change): usdt.e
-testnet contract address (subject to change): wbtc.e
-testnet contract address (subject to change): weth.e
-testnet evm bridge enclave address: avalanche:
 testnet.nado.xyz
 tickets.kz/my
 tms.polo-static.com
