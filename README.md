@@ -19,6 +19,9 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - `state/*.txt` — per-platform snapshots used for diffing (HackenProof).
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
+### 2026-12-03
+No new assets.
+
 ### 2026-12-02
 - X / xAI (BB - HackerOne) — 1 domain/URL
 - John Deere (VDP - HackerOne) — 1 domain/URL
