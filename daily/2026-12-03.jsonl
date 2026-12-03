@@ -1,2 +1,3 @@
 {"asset":"gc4x-api-sandbox.gocardless.com","type":"domain","program":"GoCardless Bug Bounty Program","handle":"gocardless_bbp","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/gocardless_bbp","bounty":true,"first_seen":"2026-12-03T13:51:27Z"}
 {"asset":"xero-sandbox.gocardless.com","type":"domain","program":"GoCardless Bug Bounty Program","handle":"gocardless_bbp","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/gocardless_bbp","bounty":true,"first_seen":"2026-12-03T13:51:27Z"}
+{"asset":"https://platform.ripio.com","type":"url","program":"Ripio","handle":"ripio","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/ripio","bounty":true,"first_seen":"2026-12-03T15:50:06Z"}

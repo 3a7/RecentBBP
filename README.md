@@ -21,7 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-03
 - GoCardless Bug Bounty Program (BB - HackerOne) — 2 domains/URLs
-Total: 2 domains/URLs
+- Ripio (BB - HackerOne) — 1 domain/URL
+Total: 3 domains/URLs
 
 ### 2026-12-02
 - X / xAI (BB - HackerOne) — 1 domain/URL

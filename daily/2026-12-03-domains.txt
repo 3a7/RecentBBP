@@ -1,2 +1,3 @@
 gc4x-api-sandbox.gocardless.com
 xero-sandbox.gocardless.com
+https://platform.ripio.com
