@@ -1,1 +1,2 @@
-{"run":"2026-12-03T00:50:13Z","new":0}
+{"asset":"gc4x-api-sandbox.gocardless.com","type":"domain","program":"GoCardless Bug Bounty Program","handle":"gocardless_bbp","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/gocardless_bbp","bounty":true,"first_seen":"2026-12-03T13:51:27Z"}
+{"asset":"xero-sandbox.gocardless.com","type":"domain","program":"GoCardless Bug Bounty Program","handle":"gocardless_bbp","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/gocardless_bbp","bounty":true,"first_seen":"2026-12-03T13:51:27Z"}

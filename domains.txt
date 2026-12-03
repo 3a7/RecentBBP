@@ -3832,3 +3832,5 @@ testnet contract address (subject to change): usdt.e
 testnet contract address (subject to change): wbtc.e
 testnet contract address (subject to change): weth.e
 testnet evm bridge enclave address: avalanche:
+gc4x-api-sandbox.gocardless.com
+xero-sandbox.gocardless.com
