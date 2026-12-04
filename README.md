@@ -22,6 +22,7 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 ### 2026-12-04
 - John Deere (VDP - HackerOne) — 1 domain/URL
 Total: 1 domain/URL
+- HackenProof: check failed (listing); assets from it may be missing.
 
 ### 2026-12-03
 - GoCardless Bug Bounty Program (BB - HackerOne) — 2 domains/URLs
