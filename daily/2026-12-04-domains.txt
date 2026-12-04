@@ -1,1 +1,13 @@
 gsmspecstc.deere.com
+*.costco.com
+*.costco.ca
+*.costcobusinessdelivery.com
+*.costcobusinesscentre.ca
+*.costcotravel.com
+*.costcotravel.ca
+www.costco.ca
+www.costco.com
+www.costcobusinesscentre.ca
+www.costcobusinessdelivery.com
+www.costcotravel.com
+www.costcotravel.ca

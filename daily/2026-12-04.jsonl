@@ -1,2 +1,14 @@
 {"asset":"gsmspecstc.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-04T19:50:02Z"}
 {"run":"2026-12-04T21:49:01Z","platform":"HackenProof","error":"listing"}
+{"asset":"*.costco.com","type":"wildcard","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}
+{"asset":"*.costco.ca","type":"wildcard","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}
+{"asset":"*.costcobusinessdelivery.com","type":"wildcard","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}
+{"asset":"*.costcobusinesscentre.ca","type":"wildcard","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}
+{"asset":"*.costcotravel.com","type":"wildcard","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}
+{"asset":"*.costcotravel.ca","type":"wildcard","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}
+{"asset":"www.costco.ca","type":"domain","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}
+{"asset":"www.costco.com","type":"domain","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}
+{"asset":"www.costcobusinesscentre.ca","type":"domain","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}
+{"asset":"www.costcobusinessdelivery.com","type":"domain","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}
+{"asset":"www.costcotravel.com","type":"domain","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}
+{"asset":"www.costcotravel.ca","type":"domain","program":"Costco","handle":"costco","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/costco","bounty":false,"first_seen":"2026-12-04T23:49:32Z"}

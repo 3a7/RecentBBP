@@ -21,7 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-04
 - John Deere (VDP - HackerOne) — 1 domain/URL
-Total: 1 domain/URL
+- Costco (VDP - HackerOne) — 6 domains/URLs, 6 Wildcards
+Total: 7 domains/URLs, 6 Wildcards
 
 ### 2026-12-03
 - GoCardless Bug Bounty Program (BB - HackerOne) — 2 domains/URLs
