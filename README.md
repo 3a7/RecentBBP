@@ -23,7 +23,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - DIB-VDP (VDP - HackerOne) — 2 IPs/CIDRs
 - Urban Company (BB - HackerOne) — 2 domains/URLs
 - d-you App & German EUDI Wallet Ecosystem (BB - HackerOne) — 1 domain/URL
-Total: 3 domains/URLs, 2 IPs/CIDRs
+- Equifax-vdp (VDP - HackerOne) — 7 Wildcards
+Total: 3 domains/URLs, 2 IPs/CIDRs, 7 Wildcards
 
 ### 2026-12-06
 - BlackRock (VDP - HackerOne) — 1 IP/CIDR

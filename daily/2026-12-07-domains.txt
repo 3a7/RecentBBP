@@ -1,3 +1,10 @@
 partner.urbancompany.com
 eudi-hub.gov.de
 www.urbancompany.com
+*.circuloapps.com
+*.circuloapps.mx
+*.circulodecredito.com.mx
+*.circulodeinnovacion.com
+*.circulodeinnovacion.com.mx
+*.solicita-tu-credito.com
+*.solicituddigital.com
