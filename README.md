@@ -21,7 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-07
 - DIB-VDP (VDP - HackerOne) — 2 IPs/CIDRs
-Total: 2 IPs/CIDRs
+- Urban Company (BB - HackerOne) — 1 domain/URL
+Total: 1 domain/URL, 2 IPs/CIDRs
 
 ### 2026-12-06
 - BlackRock (VDP - HackerOne) — 1 IP/CIDR

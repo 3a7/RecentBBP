@@ -1,3 +1,4 @@
 {"run":"2026-12-07T07:49:23Z","platform":"HackerOne","error":"2 handles errored: cbre fiserv "}
 {"asset":"40.75.140.95","type":"ip","program":"DIB-VDP","handle":"dib-vdp","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/dib-vdp","bounty":false,"first_seen":"2026-12-07T11:49:27Z"}
 {"asset":"40.75.137.53","type":"ip","program":"DIB-VDP","handle":"dib-vdp","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/dib-vdp","bounty":false,"first_seen":"2026-12-07T11:49:27Z"}
+{"asset":"partner.urbancompany.com","type":"domain","program":"Urban Company","handle":"urbancompany","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/urbancompany","bounty":true,"first_seen":"2026-12-07T14:49:51Z"}
