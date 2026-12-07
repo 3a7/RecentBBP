@@ -21,7 +21,6 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-07
 No new assets.
-- HackerOne: check failed (2 handles errored: cbre fiserv ); assets from it may be missing.
 
 ### 2026-12-06
 - BlackRock (VDP - HackerOne) — 1 IP/CIDR
