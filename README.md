@@ -19,6 +19,9 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - `state/*.txt` — per-platform snapshots used for diffing (HackenProof).
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
+### 2026-12-07
+No new assets.
+
 ### 2026-12-06
 - BlackRock (VDP - HackerOne) — 1 IP/CIDR
 Total: 1 IP/CIDR
