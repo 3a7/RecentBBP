@@ -3,3 +3,4 @@
 {"asset":"40.75.137.53","type":"ip","program":"DIB-VDP","handle":"dib-vdp","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/dib-vdp","bounty":false,"first_seen":"2026-12-07T11:49:27Z"}
 {"asset":"partner.urbancompany.com","type":"domain","program":"Urban Company","handle":"urbancompany","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/urbancompany","bounty":true,"first_seen":"2026-12-07T14:49:51Z"}
 {"asset":"eudi-hub.gov.de","type":"domain","program":"d-you App & German EUDI Wallet Ecosystem","handle":"common_codes","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/common_codes","bounty":true,"first_seen":"2026-12-07T15:49:59Z"}
+{"asset":"www.urbancompany.com","type":"domain","program":"Urban Company","handle":"urbancompany","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/urbancompany","bounty":true,"first_seen":"2026-12-07T18:49:42Z"}
