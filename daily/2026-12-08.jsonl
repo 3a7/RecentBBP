@@ -1,3 +1,5 @@
 {"run":"2026-12-08T00:48:39Z","platform":"HackenProof","error":"slugs 284/334"}
 {"asset":"*.digitalriskreduction.com","type":"wildcard","program":"Equifax-vdp","handle":"equifax","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/equifax","bounty":false,"first_seen":"2026-12-08T04:49:10Z"}
 {"run":"2026-12-08T14:50:08Z","platform":"HackerOne","error":"1 handles errored: cbre "}
+{"asset":"rg-node.devl.myvirtualsuper.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-08T15:49:47Z"}
+{"asset":"http://hytale.dev","type":"url","program":"Hypixel Studios Managed Bug Bounty Engagement","handle":"hypixel-studios-mbb-og","platform":"Bugcrowd","kind":"BB","url":"https://bugcrowd.com/engagements/hypixel-studios-mbb-og","bounty":true,"first_seen":"2026-12-08T15:49:47Z"}

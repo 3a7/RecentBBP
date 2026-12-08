@@ -1,1 +1,3 @@
 *.digitalriskreduction.com
+rg-node.devl.myvirtualsuper.com
+http://hytale.dev

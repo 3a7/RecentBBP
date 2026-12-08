@@ -21,8 +21,9 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-08
 - Equifax-vdp (VDP - HackerOne) — 1 Wildcard
-Total: 1 Wildcard
-- HackerOne: check failed (1 handles errored: cbre ); assets from it may be missing.
+- John Deere (VDP - HackerOne) — 1 domain/URL
+- Hypixel Studios Managed Bug Bounty Engagement (BB - Bugcrowd) — 1 domain/URL
+Total: 2 domains/URLs, 1 Wildcard
 
 ### 2026-12-07
 - DIB-VDP (VDP - HackerOne) — 2 IPs/CIDRs
