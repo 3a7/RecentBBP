@@ -3,3 +3,5 @@
 {"run":"2026-12-08T14:50:08Z","platform":"HackerOne","error":"1 handles errored: cbre "}
 {"asset":"rg-node.devl.myvirtualsuper.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-08T15:49:47Z"}
 {"asset":"http://hytale.dev","type":"url","program":"Hypixel Studios Managed Bug Bounty Engagement","handle":"hypixel-studios-mbb-og","platform":"Bugcrowd","kind":"BB","url":"https://bugcrowd.com/engagements/hypixel-studios-mbb-og","bounty":true,"first_seen":"2026-12-08T15:49:47Z"}
+{"asset":"space-viewer.mfg-emerging-technologies-devl-floating.us.e11.c01.johndeerecloud.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-08T17:49:43Z"}
+{"asset":"api-space-viewer-devl.tal.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-08T17:49:43Z"}
