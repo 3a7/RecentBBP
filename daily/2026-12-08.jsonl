@@ -6,3 +6,7 @@
 {"asset":"space-viewer.mfg-emerging-technologies-devl-floating.us.e11.c01.johndeerecloud.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-08T17:49:43Z"}
 {"asset":"api-space-viewer-devl.tal.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-08T17:49:43Z"}
 {"asset":"barcodeapi.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-08T19:49:33Z"}
+{"asset":"atmlocatoradmin.visaonline.com","type":"domain","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-08T20:49:29Z"}
+{"asset":"feeschedule.visaonline.com","type":"domain","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-08T20:49:29Z"}
+{"asset":"indiairf.visaonline.com","type":"domain","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-08T20:49:29Z"}
+{"asset":"virpcm.visaonline.com","type":"domain","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-08T20:49:29Z"}

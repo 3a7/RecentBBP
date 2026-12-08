@@ -4,3 +4,7 @@ http://hytale.dev
 space-viewer.mfg-emerging-technologies-devl-floating.us.e11.c01.johndeerecloud.com
 api-space-viewer-devl.tal.deere.com
 barcodeapi.deere.com
+atmlocatoradmin.visaonline.com
+feeschedule.visaonline.com
+indiairf.visaonline.com
+virpcm.visaonline.com
