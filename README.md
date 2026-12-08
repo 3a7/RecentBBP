@@ -21,7 +21,6 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-08
 No new assets.
-- HackenProof: check failed (slugs 284/334); assets from it may be missing.
 
 ### 2026-12-07
 - DIB-VDP (VDP - HackerOne) — 2 IPs/CIDRs
