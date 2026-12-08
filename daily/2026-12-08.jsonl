@@ -10,3 +10,4 @@
 {"asset":"feeschedule.visaonline.com","type":"domain","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-08T20:49:29Z"}
 {"asset":"indiairf.visaonline.com","type":"domain","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-08T20:49:29Z"}
 {"asset":"virpcm.visaonline.com","type":"domain","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-08T20:49:29Z"}
+{"asset":"deeremsapi.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-08T22:49:11Z"}
