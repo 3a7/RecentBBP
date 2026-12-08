@@ -3858,3 +3858,4 @@ www.urbancompany.com
 *.circulodeinnovacion.com.mx
 *.solicita-tu-credito.com
 *.solicituddigital.com
+*.digitalriskreduction.com
