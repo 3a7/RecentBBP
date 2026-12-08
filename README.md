@@ -22,6 +22,7 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 ### 2026-12-08
 - Equifax-vdp (VDP - HackerOne) — 1 Wildcard
 Total: 1 Wildcard
+- HackerOne: check failed (1 handles errored: cbre ); assets from it may be missing.
 
 ### 2026-12-07
 - DIB-VDP (VDP - HackerOne) — 2 IPs/CIDRs
