@@ -10,3 +10,7 @@ knox.beta.blendlabs.com
 https://mcp.upwork.com/mcp
 https://mcp.upwork.com/register
 https://upwork.com/api/v3/oauth2/token
+dnsbatchv.dpn.deere.com
+athenaeum.ghns-integration-enablement-devl-standalone.us.e00.c01.johndeerecloud.com
+https://blog.myfitnesspal.com
+https://news.myfitnesspal.com

@@ -23,11 +23,11 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - Social Deal (BB - Intigriti) — 4 domains/URLs
 - Ticko Testnet Web (BB - HackenProof) — 1 domain/URL
 - Superbet (BB - HackerOne) — 1 Wildcard
-- John Deere (VDP - HackerOne) — 2 domains/URLs
+- John Deere (VDP - HackerOne) — 4 domains/URLs
 - Blend Labs (BB - HackerOne) — 1 domain/URL
 - Upwork (BB - Bugcrowd) — 3 domains/URLs
-Total: 11 domains/URLs, 1 Wildcard
-- HackerOne: check failed (5 handles errored: valve john-deere clarivate cbre fiserv ); assets from it may be missing.
+- MyFitnessPal Managed Bug Bounty (BB - Bugcrowd) — 2 domains/URLs
+Total: 15 domains/URLs, 1 Wildcard
 
 ### 2026-12-08
 - Equifax-vdp (VDP - HackerOne) — 1 Wildcard
