@@ -15,3 +15,6 @@ athenaeum.ghns-integration-enablement-devl-standalone.us.e00.c01.johndeerecloud.
 https://blog.myfitnesspal.com
 https://news.myfitnesspal.com
 fiftyone-teams.deere.com
+team.deere.com
+visa.com.au
+https://www.visa.com.az/az_az/account/registration
