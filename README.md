@@ -20,7 +20,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
 ### 2026-12-09
-No new assets.
+- Social Deal (BB - Intigriti) — 2 domains/URLs
+Total: 2 domains/URLs
 
 ### 2026-12-08
 - Equifax-vdp (VDP - HackerOne) — 1 Wildcard
