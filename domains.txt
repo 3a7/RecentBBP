@@ -3889,3 +3889,10 @@ fiftyone-teams.deere.com
 team.deere.com
 visa.com.au
 https://www.visa.com.az/az_az/account/registration
+mudwater.bayc.com
+assets.mudwater.bayc.com
+mudwater.game
+https://*.saytechnologies.com
+*.sip.*.twilio.com
+static*.twilio.com
+app.segment.com

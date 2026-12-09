@@ -28,7 +28,10 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - Upwork (BB - Bugcrowd) — 3 domains/URLs
 - MyFitnessPal Managed Bug Bounty (BB - Bugcrowd) — 2 domains/URLs
 - Visa (BB - HackerOne) — 2 domains/URLs
-Total: 19 domains/URLs, 1 Wildcard
+- Yuga Labs (BB - HackerOne) — 3 domains/URLs
+- Robinhood Markets (VDP - HackerOne) — 1 domain/URL
+- Twilio (BB - HackerOne) — 2 domains/URLs, 1 Wildcard
+Total: 25 domains/URLs, 2 Wildcards
 
 ### 2026-12-08
 - Equifax-vdp (VDP - HackerOne) — 1 Wildcard

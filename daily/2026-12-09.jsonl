@@ -19,3 +19,10 @@
 {"asset":"team.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-09T19:49:38Z"}
 {"asset":"visa.com.au","type":"domain","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-09T19:49:38Z"}
 {"asset":"https://www.visa.com.az/az_az/account/registration","type":"url","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-09T19:49:38Z"}
+{"asset":"mudwater.bayc.com","type":"domain","program":"Yuga Labs","handle":"yuga_labs","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/yuga_labs","bounty":true,"first_seen":"2026-12-09T22:49:25Z"}
+{"asset":"assets.mudwater.bayc.com","type":"domain","program":"Yuga Labs","handle":"yuga_labs","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/yuga_labs","bounty":true,"first_seen":"2026-12-09T22:49:25Z"}
+{"asset":"mudwater.game","type":"domain","program":"Yuga Labs","handle":"yuga_labs","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/yuga_labs","bounty":true,"first_seen":"2026-12-09T22:49:25Z"}
+{"asset":"https://*.saytechnologies.com","type":"wildcard","program":"Robinhood Markets","handle":"robinhood_markets","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/robinhood_markets","bounty":false,"first_seen":"2026-12-09T22:49:25Z"}
+{"asset":"*.sip.*.twilio.com","type":"wildcard","program":"Twilio","handle":"twilio","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/twilio","bounty":true,"first_seen":"2026-12-09T22:49:25Z"}
+{"asset":"static*.twilio.com","type":"wildcard","program":"Twilio","handle":"twilio","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/twilio","bounty":true,"first_seen":"2026-12-09T22:49:25Z"}
+{"asset":"app.segment.com","type":"domain","program":"Twilio","handle":"twilio","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/twilio","bounty":true,"first_seen":"2026-12-09T22:49:25Z"}
