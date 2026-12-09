@@ -3875,3 +3875,5 @@ http://affiliate.socialdeal.nl
 http://partner.socialdeal.de
 https://testnet.ticko.xyz
 *.napoleongames.ro
+data-conversion.deere.com
+status.brtws.com
