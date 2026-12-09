@@ -6,3 +6,7 @@ https://testnet.ticko.xyz
 *.napoleongames.ro
 data-conversion.deere.com
 status.brtws.com
+knox.beta.blendlabs.com
+https://mcp.upwork.com/mcp
+https://mcp.upwork.com/register
+https://upwork.com/api/v3/oauth2/token

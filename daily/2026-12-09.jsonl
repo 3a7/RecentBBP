@@ -6,3 +6,8 @@
 {"asset":"*.napoleongames.ro","type":"wildcard","program":"Superbet","handle":"superbet","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/superbet","bounty":true,"first_seen":"2026-12-09T10:49:36Z"}
 {"asset":"data-conversion.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-09T15:50:00Z"}
 {"asset":"status.brtws.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-09T15:50:00Z"}
+{"asset":"knox.beta.blendlabs.com","type":"domain","program":"Blend Labs","handle":"blend-labs","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/blend-labs","bounty":true,"first_seen":"2026-12-09T16:58:45Z"}
+{"asset":"https://mcp.upwork.com/mcp","type":"url","program":"Upwork","handle":"upwork","platform":"Bugcrowd","kind":"BB","url":"https://bugcrowd.com/engagements/upwork","bounty":true,"first_seen":"2026-12-09T16:58:45Z"}
+{"asset":"https://mcp.upwork.com/register","type":"url","program":"Upwork","handle":"upwork","platform":"Bugcrowd","kind":"BB","url":"https://bugcrowd.com/engagements/upwork","bounty":true,"first_seen":"2026-12-09T16:58:45Z"}
+{"asset":"https://upwork.com/api/v3/oauth2/token","type":"url","program":"Upwork","handle":"upwork","platform":"Bugcrowd","kind":"BB","url":"https://bugcrowd.com/engagements/upwork","bounty":true,"first_seen":"2026-12-09T16:58:45Z"}
+{"run":"2026-12-09T16:58:45Z","platform":"HackerOne","error":"5 handles errored: valve john-deere clarivate cbre fiserv "}
