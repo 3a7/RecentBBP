@@ -3,3 +3,4 @@ https://www.socialdeal.nl/blog/den-bosch/beste-restaurants-c8f0769e7b
 http://affiliate.socialdeal.nl
 http://partner.socialdeal.de
 https://testnet.ticko.xyz
+*.napoleongames.ro

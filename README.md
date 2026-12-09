@@ -22,7 +22,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 ### 2026-12-09
 - Social Deal (BB - Intigriti) — 4 domains/URLs
 - Ticko Testnet Web (BB - HackenProof) — 1 domain/URL
-Total: 5 domains/URLs
+- Superbet (BB - HackerOne) — 1 Wildcard
+Total: 5 domains/URLs, 1 Wildcard
 
 ### 2026-12-08
 - Equifax-vdp (VDP - HackerOne) — 1 Wildcard
