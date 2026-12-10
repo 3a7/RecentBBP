@@ -3898,3 +3898,4 @@ static*.twilio.com
 app.segment.com
 https://auth.mobilevikings.be
 *.minggo.io
+ke-welo-edge.kreiselelectric.com

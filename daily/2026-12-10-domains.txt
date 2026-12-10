@@ -1,2 +1,3 @@
 https://auth.mobilevikings.be
 *.minggo.io
+ke-welo-edge.kreiselelectric.com
