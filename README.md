@@ -21,7 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-10
 - Mobile Vikings (BB - Intigriti) — 1 domain/URL
-Total: 1 domain/URL
+- Partena Professional VDP (BB - Intigriti) — 1 Wildcard
+Total: 1 domain/URL, 1 Wildcard
 
 ### 2026-12-09
 - Social Deal (BB - Intigriti) — 4 domains/URLs

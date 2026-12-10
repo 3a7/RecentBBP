@@ -1,1 +1,2 @@
 https://auth.mobilevikings.be
+*.minggo.io

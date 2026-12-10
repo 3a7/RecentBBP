@@ -3897,3 +3897,4 @@ https://*.saytechnologies.com
 static*.twilio.com
 app.segment.com
 https://auth.mobilevikings.be
+*.minggo.io
