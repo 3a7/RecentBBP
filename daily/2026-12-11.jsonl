@@ -1,2 +1,3 @@
 {"asset":"https://dojo-yeswehack.com/challenge-of-the-month/dojo-57","type":"url","program":"YesWeHack Dojo","handle":"dojo","platform":"YesWeHack","kind":"BB","url":"https://yeswehack.com/programs/dojo","bounty":false,"first_seen":"2026-12-11T14:49:43Z"}
 {"asset":"devl-vhb.nprd-exco.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-11T15:50:12Z"}
+{"asset":"glpp.marriott.com","type":"domain","program":"Marriott Bug Bounty Program","handle":"marriott","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/marriott","bounty":true,"first_seen":"2026-12-11T18:49:41Z"}
