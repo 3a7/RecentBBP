@@ -20,7 +20,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
 ### 2026-12-11
-No new assets.
+- YesWeHack Dojo (BB - YesWeHack) — 1 domain/URL
+Total: 1 domain/URL
 
 ### 2026-12-10
 - Mobile Vikings (BB - Intigriti) — 1 domain/URL
