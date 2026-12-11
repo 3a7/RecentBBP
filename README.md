@@ -21,7 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-11
 - YesWeHack Dojo (BB - YesWeHack) — 1 domain/URL
-Total: 1 domain/URL
+- John Deere (VDP - HackerOne) — 1 domain/URL
+Total: 2 domains/URLs
 
 ### 2026-12-10
 - Mobile Vikings (BB - Intigriti) — 1 domain/URL
