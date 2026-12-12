@@ -3904,3 +3904,7 @@ serviceadvisor.deere.com
 https://dojo-yeswehack.com/challenge-of-the-month/dojo-57
 devl-vhb.nprd-exco.deere.com
 glpp.marriott.com
+*.stahl.com
+*.pielcolor.com
+*.icpindustrial.com
+*.weilburgergraphics.com

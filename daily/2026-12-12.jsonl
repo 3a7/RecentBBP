@@ -1,1 +1,4 @@
-{"run":"2026-12-12T00:49:33Z","new":0}
+{"asset":"*.stahl.com","type":"wildcard","program":"Henkel","handle":"henkel_vdp","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/henkel_vdp","bounty":false,"first_seen":"2026-12-12T05:49:20Z"}
+{"asset":"*.pielcolor.com","type":"wildcard","program":"Henkel","handle":"henkel_vdp","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/henkel_vdp","bounty":false,"first_seen":"2026-12-12T05:49:20Z"}
+{"asset":"*.icpindustrial.com","type":"wildcard","program":"Henkel","handle":"henkel_vdp","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/henkel_vdp","bounty":false,"first_seen":"2026-12-12T05:49:20Z"}
+{"asset":"*.weilburgergraphics.com","type":"wildcard","program":"Henkel","handle":"henkel_vdp","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/henkel_vdp","bounty":false,"first_seen":"2026-12-12T05:49:20Z"}

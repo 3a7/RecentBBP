@@ -20,7 +20,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
 ### 2026-12-12
-No new assets.
+- Henkel (VDP - HackerOne) — 4 Wildcards
+Total: 4 Wildcards
 
 ### 2026-12-11
 - YesWeHack Dojo (BB - YesWeHack) — 1 domain/URL
