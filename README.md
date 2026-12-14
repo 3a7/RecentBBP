@@ -24,7 +24,9 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - Visa (BB - HackerOne) — 3 domains/URLs
 - Deribit (BB - HackerOne) — 1 domain/URL
 - Hex Vulnerability Disclosure Program (BB - Intigriti) — 1 domain/URL
-Total: 7 domains/URLs
+- John Deere (VDP - HackerOne) — 1 domain/URL
+Total: 8 domains/URLs
+- HackenProof: check failed (listing); assets from it may be missing.
 
 ### 2026-12-13
 No new assets.
