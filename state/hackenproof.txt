@@ -57,7 +57,6 @@
 *.tickets.ua
 *.ton.diamonds
 *.tothemoon.com
-*.white.market
 /dns4/bootstrap.whitechain.io/tcp/9222/p2p/16uiu2hakybwsbfb28eup6nyjhmwcym9ndywkry5gsuuqykhua3cp
 1inch.com
 1inch.network
@@ -451,6 +450,7 @@ web application
 web.bittrex.com 
 webapp
 wgc.polo-static.com
+white.market
 whitebit.com
 windows app
 ws-web.poloniex.com
