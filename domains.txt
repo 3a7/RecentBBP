@@ -3909,3 +3909,5 @@ glpp.marriott.com
 *.icpindustrial.com
 *.weilburgergraphics.com
 api.white.market
+developer.currencycloud.com
+developers.pismo.io

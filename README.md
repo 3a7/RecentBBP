@@ -21,7 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-14
 - WhiteMarket Web (BB - HackenProof) — 1 domain/URL
-Total: 1 domain/URL
+- Visa (BB - HackerOne) — 2 domains/URLs
+Total: 3 domains/URLs
 
 ### 2026-12-13
 No new assets.
