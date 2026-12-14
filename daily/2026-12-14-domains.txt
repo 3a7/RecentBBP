@@ -3,3 +3,4 @@ developer.currencycloud.com
 developers.pismo.io
 white.market
 drb-projects.com
+https://bugbounty.hex.tech
