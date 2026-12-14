@@ -82,6 +82,7 @@ api.geckoterminal.com
 api.kuna.io
 api.kunapay.io
 api.poloniex.com
+api.white.market
 api2.poloniex.com
 apis
 app.lachain.io

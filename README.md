@@ -20,7 +20,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
 ### 2026-12-14
-No new assets.
+- WhiteMarket Web (BB - HackenProof) — 1 domain/URL
+Total: 1 domain/URL
 
 ### 2026-12-13
 No new assets.

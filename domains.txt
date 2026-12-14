@@ -3908,3 +3908,4 @@ glpp.marriott.com
 *.pielcolor.com
 *.icpindustrial.com
 *.weilburgergraphics.com
+api.white.market
