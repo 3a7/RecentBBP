@@ -56,3 +56,4 @@ rnhelpcenter.rocketnow.co.jp
 coinmate.io
 https://coinmate.io/api
 channel-salesmanual-ecs-fargate.channel-pa-services-prod-vpn.us.e06.c01.johndeerecloud.com
+www.scriptdrop.co
