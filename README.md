@@ -20,8 +20,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
 ### 2026-12-15
-- Coupang (BB - HackerOne) — 47 domains/URLs
-Total: 47 domains/URLs
+- Coupang (BB - HackerOne) — 55 domains/URLs
+Total: 55 domains/URLs
 
 ### 2026-12-14
 - WhiteMarket Web (BB - HackenProof) — 2 domains/URLs

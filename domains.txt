@@ -3963,3 +3963,11 @@ tw.coupangcorp.com
 tw.coupangls.com
 csg-d.rocketnow.co.jp
 csg-m.rocketnow.co.jp
+www.rocketnow.co.jp
+ljc.jp.coupang.com
+csg.rocketnow.co.jp
+customer-web.rocketnow.co.jp
+mauth.rocketnow.co.jp
+member.rocketnow.co.jp
+pay.rocketnow.co.jp
+rnhelpcenter.rocketnow.co.jp
