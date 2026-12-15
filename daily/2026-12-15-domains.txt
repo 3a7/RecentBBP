@@ -53,3 +53,5 @@ mauth.rocketnow.co.jp
 member.rocketnow.co.jp
 pay.rocketnow.co.jp
 rnhelpcenter.rocketnow.co.jp
+coinmate.io
+https://coinmate.io/api

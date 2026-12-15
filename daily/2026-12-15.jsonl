@@ -53,3 +53,5 @@
 {"asset":"member.rocketnow.co.jp","type":"domain","program":"Coupang","handle":"coupang","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/coupang","bounty":true,"first_seen":"2026-12-15T09:49:44Z"}
 {"asset":"pay.rocketnow.co.jp","type":"domain","program":"Coupang","handle":"coupang","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/coupang","bounty":true,"first_seen":"2026-12-15T09:49:44Z"}
 {"asset":"rnhelpcenter.rocketnow.co.jp","type":"domain","program":"Coupang","handle":"coupang","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/coupang","bounty":true,"first_seen":"2026-12-15T09:49:44Z"}
+{"asset":"coinmate.io","type":"domain","program":"CoinMate.io","handle":"coinmate","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/coinmate","bounty":true,"first_seen":"2026-12-15T11:49:14Z"}
+{"asset":"https://coinmate.io/api","type":"url","program":"CoinMate.io","handle":"coinmate","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/coinmate","bounty":true,"first_seen":"2026-12-15T11:49:14Z"}

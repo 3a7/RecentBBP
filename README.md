@@ -21,7 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-15
 - Coupang (BB - HackerOne) — 55 domains/URLs
-Total: 55 domains/URLs
+- CoinMate.io (BB - HackerOne) — 2 domains/URLs
+Total: 57 domains/URLs
 
 ### 2026-12-14
 - WhiteMarket Web (BB - HackenProof) — 2 domains/URLs
