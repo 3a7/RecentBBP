@@ -23,8 +23,10 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - NAVI Protocol Web (BB - HackenProof) — 1 domain/URL
 - Monash University Bug Bounty (BB - Bugcrowd) — 25 domains/URLs
 - University of Basel VDP (BB - Intigriti) — 1 domain/URL
-- Fiserv (VDP - HackerOne) — 304 domains/URLs
-Total: 331 domains/URLs
+- Fiserv (VDP - HackerOne) — 332 domains/URLs
+- Goldman Sachs (BB - HackerOne) — 1 Wildcard
+- John Deere (VDP - HackerOne) — 1 domain/URL
+Total: 360 domains/URLs, 1 Wildcard
 
 ### 2026-12-16
 No new assets.
