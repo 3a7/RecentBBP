@@ -178,6 +178,7 @@ https://app.flipster.io
 https://app.idos.network
 https://app.monday.trade
 https://app.multipli.fi
+https://app.naviprotocol.io
 https://app.playground.idos.network
 https://app.redstone.finance
 https://app.routerprotocol.com
