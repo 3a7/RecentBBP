@@ -21,7 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-17
 - NAVI Protocol Web (BB - HackenProof) — 1 domain/URL
-Total: 1 domain/URL
+- Monash University Bug Bounty (BB - Bugcrowd) — 25 domains/URLs
+Total: 26 domains/URLs
 
 ### 2026-12-16
 No new assets.
