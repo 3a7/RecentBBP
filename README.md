@@ -22,13 +22,13 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 ### 2026-12-18
 - Monash University Bug Bounty (BB - Bugcrowd) — 1 domain/URL
 - hostinger  (BB - HackerOne) — 4 domains/URLs
-- Fiserv (VDP - HackerOne) — 631 domains/URLs
+- Fiserv (VDP - HackerOne) — 721 domains/URLs
 - NEAR AI (BB - HackenProof) — 5 domains/URLs, 1 Wildcard
 - Mattermost Public Bug Bounty Engagement  (BB - Bugcrowd) — 1 domain/URL
 - John Deere (VDP - HackerOne) — 3 domains/URLs
 - Stripe (BB - HackerOne) — 4 domains/URLs, 1 Wildcard
 - Visa (BB - HackerOne) — 1 domain/URL
-Total: 650 domains/URLs, 2 Wildcards
+Total: 740 domains/URLs, 2 Wildcards
 
 ### 2026-12-17
 - NAVI Protocol Web (BB - HackenProof) — 1 domain/URL
