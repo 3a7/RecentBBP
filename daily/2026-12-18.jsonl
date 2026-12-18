@@ -647,3 +647,6 @@
 {"asset":"crypto.link.com","type":"domain","program":"Stripe","handle":"stripe","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/stripe","bounty":true,"first_seen":"2026-12-18T17:50:20Z"}
 {"asset":"link.com","type":"domain","program":"Stripe","handle":"stripe","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/stripe","bounty":true,"first_seen":"2026-12-18T17:50:20Z"}
 {"asset":"app.onelink.com","type":"domain","program":"Stripe","handle":"stripe","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/stripe","bounty":true,"first_seen":"2026-12-18T17:50:20Z"}
+{"asset":"pegacsfscert.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-18T19:49:53Z"}
+{"asset":"api-lotus.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-18T19:49:53Z"}
+{"asset":"https://ebctest.cybersource.com/oauth","type":"url","program":"Visa","handle":"visa","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/visa","bounty":true,"first_seen":"2026-12-18T19:49:53Z"}

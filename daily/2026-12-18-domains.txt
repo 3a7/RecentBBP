@@ -647,3 +647,6 @@ app.link.com
 crypto.link.com
 link.com
 app.onelink.com
+pegacsfscert.deere.com
+api-lotus.deere.com
+https://ebctest.cybersource.com/oauth
