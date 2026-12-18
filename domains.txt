@@ -4373,3 +4373,4 @@ bcc.cardconnect.com
 bccpayments.cardconnect.com
 bccpayments.prinpay.com
 bccpayments-uat.cardconnect.com
+https://apps.connect.monash.edu/apex
