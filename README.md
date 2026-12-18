@@ -26,7 +26,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - NEAR AI (BB - HackenProof) — 5 domains/URLs, 1 Wildcard
 - Mattermost Public Bug Bounty Engagement  (BB - Bugcrowd) — 1 domain/URL
 - John Deere (VDP - HackerOne) — 1 domain/URL
-Total: 643 domains/URLs, 1 Wildcard
+- Stripe (BB - HackerOne) — 4 domains/URLs, 1 Wildcard
+Total: 647 domains/URLs, 2 Wildcards
 
 ### 2026-12-17
 - NAVI Protocol Web (BB - HackenProof) — 1 domain/URL

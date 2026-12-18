@@ -642,3 +642,8 @@ summit.prinpay.com
 summit-uat.cardconnect.com
 supremegolf.cardconnect.com
 supremegolf-uat.cardconnect.com
+*.link.com
+app.link.com
+crypto.link.com
+link.com
+app.onelink.com

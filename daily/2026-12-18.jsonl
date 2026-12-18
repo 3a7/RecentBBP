@@ -642,3 +642,8 @@
 {"asset":"summit-uat.cardconnect.com","type":"domain","program":"Fiserv","handle":"fiserv","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/fiserv","bounty":false,"first_seen":"2026-12-18T16:49:35Z"}
 {"asset":"supremegolf.cardconnect.com","type":"domain","program":"Fiserv","handle":"fiserv","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/fiserv","bounty":false,"first_seen":"2026-12-18T16:49:35Z"}
 {"asset":"supremegolf-uat.cardconnect.com","type":"domain","program":"Fiserv","handle":"fiserv","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/fiserv","bounty":false,"first_seen":"2026-12-18T16:49:35Z"}
+{"asset":"*.link.com","type":"wildcard","program":"Stripe","handle":"stripe","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/stripe","bounty":true,"first_seen":"2026-12-18T17:50:20Z"}
+{"asset":"app.link.com","type":"domain","program":"Stripe","handle":"stripe","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/stripe","bounty":true,"first_seen":"2026-12-18T17:50:20Z"}
+{"asset":"crypto.link.com","type":"domain","program":"Stripe","handle":"stripe","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/stripe","bounty":true,"first_seen":"2026-12-18T17:50:20Z"}
+{"asset":"link.com","type":"domain","program":"Stripe","handle":"stripe","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/stripe","bounty":true,"first_seen":"2026-12-18T17:50:20Z"}
+{"asset":"app.onelink.com","type":"domain","program":"Stripe","handle":"stripe","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/stripe","bounty":true,"first_seen":"2026-12-18T17:50:20Z"}
