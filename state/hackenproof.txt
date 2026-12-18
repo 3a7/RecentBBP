@@ -38,6 +38,7 @@
 *.kucoin.com
 *.levex.com
 *.multipli.fi
+*.near.ai
 *.near.org
 *.ofza.com
 *.okx.com
@@ -146,6 +147,7 @@ https://admin-panel.sweedpos.com/*
 https://affiliate.cryptology.com
 https://affiliate.tothemoon.com
 https://agent.alphax.com
+https://agent.near.ai
 https://alpha.yellow.org
 https://alphasec.trade
 https://alphax.com
@@ -212,6 +214,10 @@ https://cashier-sales.sweedpos.com/*
 https://cashier.sweedpos.com/* 
 https://chrome.google.com/webstore/detail/flow-core/hpclkefagolihohboafpheddmmgdffjm
 https://citrea.xyz/batch-explorer
+https://cloud-admin.near.ai
+https://cloud-api.near.ai
+https://cloud-platform.near.ai
+https://cloud.near.ai
 https://coinstore-openapi.github.io/en/#45fa4e00db
 https://crash.fun
 https://cronosid.xyz
