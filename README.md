@@ -21,7 +21,6 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-19
 No new assets.
-- Bugcrowd: check failed (1 changelogs unreadable); assets from it may be missing.
 
 ### 2026-12-18
 - Monash University Bug Bounty (BB - Bugcrowd) — 1 domain/URL
