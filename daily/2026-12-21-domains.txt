@@ -534,3 +534,6 @@ cert-latam-api-fiservapps-xc.ns1.fiservapis.com
 commercehub-ebay-cert-xc.ns1.fiservapis.com
 commercehub-ebay-xc.ns1.fiservapis.com
 connect-cert-xc.apac.ns1.fiservapis.com
+connect-cert.fiservapps.com
+hivetest.turntown.com
+connect-cert.latam.fiservapis.com

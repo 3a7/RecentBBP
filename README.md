@@ -22,11 +22,12 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 ### 2026-12-21
 - Alshaya (VDP - HackerOne) — 3 domains/URLs
 - VFS Global Bug Bounty Program (BB - YesWeHack) — 1 domain/URL
-- Fiserv (VDP - HackerOne) — 528 domains/URLs
+- Fiserv (VDP - HackerOne) — 530 domains/URLs
 - Superbet (BB - HackerOne) — 1 domain/URL
 - TransUnion LLC (VDP - HackerOne) — 2 domains/URLs
 - Mars (VDP - HackerOne) — 1 Wildcard
-Total: 535 domains/URLs, 1 Wildcard
+- CBRE (VDP - HackerOne) — 1 domain/URL
+Total: 538 domains/URLs, 1 Wildcard
 
 ### 2026-12-20
 No new assets.

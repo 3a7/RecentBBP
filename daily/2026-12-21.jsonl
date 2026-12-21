@@ -536,3 +536,6 @@
 {"asset":"commercehub-ebay-cert-xc.ns1.fiservapis.com","type":"domain","program":"Fiserv","handle":"fiserv","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/fiserv","bounty":false,"first_seen":"2026-12-21T19:49:59Z"}
 {"asset":"commercehub-ebay-xc.ns1.fiservapis.com","type":"domain","program":"Fiserv","handle":"fiserv","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/fiserv","bounty":false,"first_seen":"2026-12-21T19:49:59Z"}
 {"asset":"connect-cert-xc.apac.ns1.fiservapis.com","type":"domain","program":"Fiserv","handle":"fiserv","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/fiserv","bounty":false,"first_seen":"2026-12-21T19:49:59Z"}
+{"asset":"connect-cert.fiservapps.com","type":"domain","program":"Fiserv","handle":"fiserv","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/fiserv","bounty":false,"first_seen":"2026-12-21T20:49:37Z"}
+{"asset":"hivetest.turntown.com","type":"domain","program":"CBRE","handle":"cbre","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/cbre","bounty":false,"first_seen":"2026-12-21T20:49:37Z"}
+{"asset":"connect-cert.latam.fiservapis.com","type":"domain","program":"Fiserv","handle":"fiserv","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/fiserv","bounty":false,"first_seen":"2026-12-21T20:49:37Z"}
