@@ -21,7 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-21
 - Alshaya (VDP - HackerOne) — 3 domains/URLs
-Total: 3 domains/URLs
+- VFS Global Bug Bounty Program (BB - YesWeHack) — 1 domain/URL
+Total: 4 domains/URLs
 
 ### 2026-12-20
 No new assets.
