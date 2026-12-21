@@ -5115,3 +5115,6 @@ dierbergs.gift.solutions
 dairyqueen-ca.gift.solutions
 dairyqueen.gift.solutions
 coldstonecreamery.gift.solutions
+eyewa.com
+theopticalclub.com
+eyewacdn.com
