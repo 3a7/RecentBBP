@@ -148,3 +148,9 @@
 {"asset":"ucom-tb-int-xc.ns1.fiservapis.com","type":"domain","program":"Fiserv","handle":"fiserv","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/fiserv","bounty":false,"first_seen":"2026-12-22T12:49:59Z"}
 {"asset":"ucom-th-int-xc.ns1.fiservapis.com","type":"domain","program":"Fiserv","handle":"fiserv","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/fiserv","bounty":false,"first_seen":"2026-12-22T12:49:59Z"}
 {"asset":"ucom-tb-xc.ns1.fiservapis.com","type":"domain","program":"Fiserv","handle":"fiserv","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/fiserv","bounty":false,"first_seen":"2026-12-22T12:49:59Z"}
+{"asset":"https://view.colsa.com","type":"url","program":"DIB-VDP","handle":"dib-vdp","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/dib-vdp","bounty":false,"first_seen":"2026-12-22T15:51:13Z"}
+{"asset":"https://remote.colsa.com","type":"url","program":"DIB-VDP","handle":"dib-vdp","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/dib-vdp","bounty":false,"first_seen":"2026-12-22T15:51:13Z"}
+{"asset":"api.cbrehost.com","type":"domain","program":"CBRE","handle":"cbre","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/cbre","bounty":false,"first_seen":"2026-12-22T15:51:13Z"}
+{"asset":"app.cbrehost.com","type":"domain","program":"CBRE","handle":"cbre","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/cbre","bounty":false,"first_seen":"2026-12-22T15:51:13Z"}
+{"asset":"cbrehost.com","type":"domain","program":"CBRE","handle":"cbre","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/cbre","bounty":false,"first_seen":"2026-12-22T15:51:13Z"}
+{"asset":"hostportal.cbrehost.com","type":"domain","program":"CBRE","handle":"cbre","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/cbre","bounty":false,"first_seen":"2026-12-22T15:51:13Z"}

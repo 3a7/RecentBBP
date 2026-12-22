@@ -21,7 +21,9 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-22
 - Fiserv (VDP - HackerOne) — 150 domains/URLs
-Total: 150 domains/URLs
+- DIB-VDP (VDP - HackerOne) — 2 domains/URLs
+- CBRE (VDP - HackerOne) — 4 domains/URLs
+Total: 156 domains/URLs
 
 ### 2026-12-21
 - Alshaya (VDP - HackerOne) — 3 domains/URLs

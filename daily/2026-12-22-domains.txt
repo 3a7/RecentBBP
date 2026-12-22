@@ -148,3 +148,9 @@ ucom-th-xc.ns1.fiservapis.com
 ucom-tb-int-xc.ns1.fiservapis.com
 ucom-th-int-xc.ns1.fiservapis.com
 ucom-tb-xc.ns1.fiservapis.com
+https://view.colsa.com
+https://remote.colsa.com
+api.cbrehost.com
+app.cbrehost.com
+cbrehost.com
+hostportal.cbrehost.com
