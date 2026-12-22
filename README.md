@@ -25,6 +25,7 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - CBRE (VDP - HackerOne) — 4 domains/URLs
 - Crowdstrike (BB - HackerOne) — 2 domains/URLs
 Total: 158 domains/URLs
+- HackerOne: check failed (1 handles errored: fiserv ); assets from it may be missing.
 
 ### 2026-12-21
 - Alshaya (VDP - HackerOne) — 3 domains/URLs

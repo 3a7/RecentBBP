@@ -156,3 +156,4 @@
 {"asset":"hostportal.cbrehost.com","type":"domain","program":"CBRE","handle":"cbre","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/cbre","bounty":false,"first_seen":"2026-12-22T15:51:13Z"}
 {"asset":"onum.com","type":"domain","program":"Crowdstrike","handle":"crowdstrike","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/crowdstrike","bounty":true,"first_seen":"2026-12-22T18:51:03Z"}
 {"asset":"onum-labs.com","type":"domain","program":"Crowdstrike","handle":"crowdstrike","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/crowdstrike","bounty":true,"first_seen":"2026-12-22T18:51:03Z"}
+{"run":"2026-12-22T23:50:52Z","platform":"HackerOne","error":"1 handles errored: fiserv "}
