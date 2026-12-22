@@ -20,7 +20,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
 ### 2026-12-22
-No new assets.
+- Fiserv (VDP - HackerOne) — 150 domains/URLs
+Total: 150 domains/URLs
 
 ### 2026-12-21
 - Alshaya (VDP - HackerOne) — 3 domains/URLs
