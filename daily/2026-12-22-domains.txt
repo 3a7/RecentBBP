@@ -154,3 +154,5 @@ api.cbrehost.com
 app.cbrehost.com
 cbrehost.com
 hostportal.cbrehost.com
+onum.com
+onum-labs.com
