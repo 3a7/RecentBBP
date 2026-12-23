@@ -22,6 +22,7 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 ### 2026-12-23
 - Coupang (BB - HackerOne) — 2 domains/URLs
 Total: 2 domains/URLs
+- HackenProof: check failed (slugs 304/334); assets from it may be missing.
 
 ### 2026-12-22
 - Fiserv (VDP - HackerOne) — 150 domains/URLs
