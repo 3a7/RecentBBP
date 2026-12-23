@@ -21,8 +21,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-23
 - Coupang (BB - HackerOne) — 2 domains/URLs
-- John Deere (VDP - HackerOne) — 1 domain/URL
-Total: 3 domains/URLs
+- John Deere (VDP - HackerOne) — 2 domains/URLs
+Total: 4 domains/URLs
 
 ### 2026-12-22
 - Fiserv (VDP - HackerOne) — 150 domains/URLs
