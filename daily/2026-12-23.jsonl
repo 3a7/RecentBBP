@@ -2,3 +2,4 @@
 {"asset":"rocket.coupangpay.com","type":"domain","program":"Coupang","handle":"coupang","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/coupang","bounty":true,"first_seen":"2026-12-23T01:49:37Z"}
 {"run":"2026-12-23T10:49:10Z","platform":"HackenProof","error":"listing"}
 {"run":"2026-12-23T15:52:10Z","platform":"HackenProof","error":"slugs 304/334"}
+{"asset":"warranty.deere.com","type":"domain","program":"John Deere","handle":"john-deere","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/john-deere","bounty":false,"first_seen":"2026-12-23T16:51:01Z"}
