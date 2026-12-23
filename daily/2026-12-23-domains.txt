@@ -1,0 +1,2 @@
+spnv-app-gateway.coupangpay.com
+rocket.coupangpay.com
