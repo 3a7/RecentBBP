@@ -27,8 +27,6 @@
 *.cube.exchange
 *.dex-trade.com
 *.doubleup.fun
-*.exmo.com
-*.flow.com
 *.gmgn.ai
 *.grovex.io
 *.hacken.io
@@ -42,7 +40,6 @@
 *.near.org
 *.ofza.com
 *.okx.com
-*.onflow.org
 *.p2pify.com
 *.phemex.com
 *.prod.cryptology.com
@@ -65,7 +62,6 @@ a.whitechain.io
 admin.kunapay.io
 amlbot.com
 api
-api & websocket
 api-docs.poloniex.com
 api.1inch.com
 api.amlbot.com
@@ -121,11 +117,9 @@ dashboard.kunapay.io
 dex-trade.com
 docs.chainstack.com
 docs.near.org
-dubai site
 earn.cex.io
 enclave server (please test on testnet only)
 enode://ca5415059bb0e7c481bccc3704d487e1ebfb0636375dd91e6f7b0b0b013156c8bba34d37f223cdafc29364f1baabbb405243b1c9bb8abf666f5ae55a92ab030a@bootstrap.whitechain.io:30304
-exmo.com
 explorer.whitechain.io
 fapi.bitunix.com
 faucet.chainstack.com
@@ -161,7 +155,6 @@ https://api.coinstore.com/api
 https://api.coinw.com
 https://api.cronos.com
 https://api.dexalot.com
-https://api.exmo.com
 https://api.flipster.io
 https://api.letsexchange.io
 https://api.linen.app
@@ -212,7 +205,6 @@ https://cashier-dev.sweedpos.com/*
 https://cashier-prime.sweedpos.com/* 
 https://cashier-sales.sweedpos.com/* 
 https://cashier.sweedpos.com/* 
-https://chrome.google.com/webstore/detail/flow-core/hpclkefagolihohboafpheddmmgdffjm
 https://citrea.xyz/batch-explorer
 https://cloud-admin.near.ai
 https://cloud-api.near.ai
@@ -243,7 +235,6 @@ https://explorer.mainnet.citrea.xyz
 https://explorer.zetachain.com
 https://ferroprotocol.com
 https://flipster.io
-https://fmcpay.com
 https://fulcrom.finance
 https://futures.coinstore.com/api
 https://futuresapi.coinw.com
@@ -343,8 +334,6 @@ https://www.dexx.ai
 https://www.doubleup.fun
 https://www.emojicoin.fun/home
 https://www.fitburn.ai
-https://www.flow.com
-https://www.gate.com
 https://www.goby.app
 https://www.hotcoin.com
 https://www.kaia.io
@@ -371,18 +360,15 @@ id.ton.org/api
 id.ton.org/v1
 id.ton.org: csbt claiming
 internal.whitebit.com
-ios app
 kissandfly.com
 kuna.io
 ladex.exchange
 latoken.com
-mac app
 main website
 mainnet-boot-0.ternoa.network
 mainnet-boot-1.ternoa.network
 mainnet-boot-2.ternoa.network
 mainnet.ternoa.network
-malta site
 mcp.chainstack.com
 money.kuna.io
 near.org
@@ -459,7 +445,6 @@ webapp
 wgc.polo-static.com
 white.market
 whitebit.com
-windows app
 ws-web.poloniex.com
 ws.blockchain.info
 ws.poloniex.com
