@@ -22,6 +22,7 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 ### 2026-12-24
 - VFS Global Bug Bounty Program (BB - YesWeHack) — 1 domain/URL
 Total: 1 domain/URL
+- HackenProof: check failed (listing); assets from it may be missing.
 
 ### 2026-12-23
 - Coupang (BB - HackerOne) — 2 domains/URLs
