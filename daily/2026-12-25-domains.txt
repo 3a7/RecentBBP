@@ -13,3 +13,5 @@ ios app
 mac app
 malta site
 windows app
+*.cube.exchange
+https://www.cube.exchange

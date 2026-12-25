@@ -25,7 +25,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - Flow Wallet  (BB - HackenProof) — 1 domain/URL
 - Flow Web (BB - HackenProof) — 1 domain/URL, 2 Wildcards
 - Gate (BB - HackenProof) — 7 domains/URLs
-Total: 12 domains/URLs, 3 Wildcards
+- Cube Exchange Web (BB - HackenProof) — 1 domain/URL, 1 Wildcard
+Total: 13 domains/URLs, 4 Wildcards
 
 ### 2026-12-24
 - VFS Global Bug Bounty Program (BB - YesWeHack) — 1 domain/URL

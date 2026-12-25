@@ -24,6 +24,7 @@
 *.console.chainstack.com
 *.core.chainstack.com
 *.cryptology.com
+*.cube.exchange
 *.dex-trade.com
 *.doubleup.fun
 *.exmo.com
@@ -335,6 +336,7 @@ https://www.bitunix.com
 https://www.btse.com
 https://www.coinex.com/en
 https://www.coinw.com
+https://www.cube.exchange
 https://www.deepcoin.com
 https://www.deepcoin.com/en/apipage
 https://www.dexx.ai

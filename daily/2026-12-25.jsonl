@@ -14,3 +14,5 @@
 {"asset":"mac app","type":"domain","program":"Gate","handle":"gate","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gate","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
 {"asset":"malta site","type":"domain","program":"Gate","handle":"gate","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gate","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
 {"asset":"windows app","type":"domain","program":"Gate","handle":"gate","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gate","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"*.cube.exchange","type":"wildcard","program":"Cube Exchange Web","handle":"cube-exchange-web","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/cube-exchange-web","bounty":true,"first_seen":"2026-12-25T14:51:12Z"}
+{"asset":"https://www.cube.exchange","type":"url","program":"Cube Exchange Web","handle":"cube-exchange-web","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/cube-exchange-web","bounty":true,"first_seen":"2026-12-25T14:51:12Z"}
