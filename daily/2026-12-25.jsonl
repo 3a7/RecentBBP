@@ -1,2 +1,16 @@
-{"run":"2026-12-25T00:48:37Z","new":0}
 {"run":"2026-12-25T00:48:37Z","platform":"HackenProof","error":"listing"}
+{"asset":"*.exmo.com","type":"wildcard","program":"EXMO","handle":"exmo","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/exmo","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"exmo.com","type":"domain","program":"EXMO","handle":"exmo","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/exmo","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"https://api.exmo.com","type":"url","program":"EXMO","handle":"exmo","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/exmo","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"https://fmcpay.com","type":"url","program":"FMCPAY Web & Mobile","handle":"fmcpay-web-and-mobile","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/fmcpay-web-and-mobile","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"https://chrome.google.com/webstore/detail/flow-core/hpclkefagolihohboafpheddmmgdffjm","type":"url","program":"Flow Wallet","handle":"flow-wallet","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/flow-wallet","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"*.flow.com","type":"wildcard","program":"Flow Web","handle":"flow-web","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/flow-web","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"*.onflow.org","type":"wildcard","program":"Flow Web","handle":"flow-web","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/flow-web","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"https://www.flow.com","type":"url","program":"Flow Web","handle":"flow-web","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/flow-web","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"api & websocket","type":"domain","program":"Gate","handle":"gate","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gate","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"dubai site","type":"domain","program":"Gate","handle":"gate","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gate","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"https://www.gate.com","type":"url","program":"Gate","handle":"gate","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gate","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"ios app","type":"domain","program":"Gate","handle":"gate","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gate","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"mac app","type":"domain","program":"Gate","handle":"gate","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gate","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"malta site","type":"domain","program":"Gate","handle":"gate","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gate","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}
+{"asset":"windows app","type":"domain","program":"Gate","handle":"gate","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gate","bounty":true,"first_seen":"2026-12-25T13:50:10Z"}

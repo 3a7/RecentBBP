@@ -5910,3 +5910,18 @@ rocket.coupangpay.com
 warranty.deere.com
 icrig.deere.com
 https://www.qatarvisacenter.com
+*.exmo.com
+exmo.com
+https://api.exmo.com
+https://fmcpay.com
+https://chrome.google.com/webstore/detail/flow-core/hpclkefagolihohboafpheddmmgdffjm
+*.flow.com
+*.onflow.org
+https://www.flow.com
+api & websocket
+dubai site
+https://www.gate.com
+ios app
+mac app
+malta site
+windows app

@@ -20,8 +20,12 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
 ### 2026-12-25
-No new assets.
-- HackenProof: check failed (listing); assets from it may be missing.
+- EXMO (BB - HackenProof) — 2 domains/URLs, 1 Wildcard
+- FMCPAY Web & Mobile (BB - HackenProof) — 1 domain/URL
+- Flow Wallet  (BB - HackenProof) — 1 domain/URL
+- Flow Web (BB - HackenProof) — 1 domain/URL, 2 Wildcards
+- Gate (BB - HackenProof) — 7 domains/URLs
+Total: 12 domains/URLs, 3 Wildcards
 
 ### 2026-12-24
 - VFS Global Bug Bounty Program (BB - YesWeHack) — 1 domain/URL
