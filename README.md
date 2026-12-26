@@ -19,6 +19,10 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - `state/*.txt` — per-platform snapshots used for diffing (HackenProof).
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
+### 2026-12-26
+No new assets.
+- HackerOne: check failed (teams); assets from it may be missing.
+
 ### 2026-12-25
 - EXMO (BB - HackenProof) — 2 domains/URLs, 1 Wildcard
 - FMCPAY Web & Mobile (BB - HackenProof) — 1 domain/URL
