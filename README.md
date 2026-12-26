@@ -21,6 +21,7 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-26
 No new assets.
+- HackenProof: check failed (listing); assets from it may be missing.
 
 ### 2026-12-25
 - EXMO (BB - HackenProof) — 2 domains/URLs, 1 Wildcard
