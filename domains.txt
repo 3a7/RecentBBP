@@ -5927,3 +5927,7 @@ malta site
 windows app
 *.cube.exchange
 https://www.cube.exchange
+*.gmgn.ai
+https://gmgn.ai
+https://us.gate.com
+https://www.goby.app

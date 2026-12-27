@@ -1,1 +1,4 @@
-{"run":"2026-12-27T00:49:50Z","new":0}
+{"asset":"*.gmgn.ai","type":"wildcard","program":"GMGN Web & Mobile","handle":"gmgn-web-and-mobile","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gmgn-web-and-mobile","bounty":true,"first_seen":"2026-12-27T18:50:07Z"}
+{"asset":"https://gmgn.ai","type":"url","program":"GMGN Web & Mobile","handle":"gmgn-web-and-mobile","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gmgn-web-and-mobile","bounty":true,"first_seen":"2026-12-27T18:50:07Z"}
+{"asset":"https://us.gate.com","type":"url","program":"Gate US","handle":"gate-us","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/gate-us","bounty":true,"first_seen":"2026-12-27T18:50:07Z"}
+{"asset":"https://www.goby.app","type":"url","program":"Goby Wallet","handle":"goby-wallet","platform":"HackenProof","kind":"BB","url":"https://hackenproof.com/programs/goby-wallet","bounty":true,"first_seen":"2026-12-27T18:50:07Z"}

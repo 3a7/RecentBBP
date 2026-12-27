@@ -1,0 +1,4 @@
+*.gmgn.ai
+https://gmgn.ai
+https://us.gate.com
+https://www.goby.app
