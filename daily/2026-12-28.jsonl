@@ -5,3 +5,4 @@
 {"asset":"https://springboard.pinelabs.com","type":"url","program":"Pine Labs Bug Bounty Program","handle":"pine-labs-bug-bounty-program","platform":"YesWeHack","kind":"BB","url":"https://yeswehack.com/programs/pine-labs-bug-bounty-program","bounty":true,"first_seen":"2026-12-28T06:50:03Z"}
 {"asset":"https://springboardmdp.pinelabs.com","type":"url","program":"Pine Labs Bug Bounty Program","handle":"pine-labs-bug-bounty-program","platform":"YesWeHack","kind":"BB","url":"https://yeswehack.com/programs/pine-labs-bug-bounty-program","bounty":true,"first_seen":"2026-12-28T06:50:03Z"}
 {"asset":"https://one.pinelabs.com","type":"url","program":"Pine Labs Bug Bounty Program","handle":"pine-labs-bug-bounty-program","platform":"YesWeHack","kind":"BB","url":"https://yeswehack.com/programs/pine-labs-bug-bounty-program","bounty":true,"first_seen":"2026-12-28T06:50:03Z"}
+{"run":"2026-12-28T10:51:47Z","platform":"HackenProof","error":"slugs 265/334"}
