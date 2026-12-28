@@ -23,7 +23,6 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - VFS Global Bug Bounty Program (BB - YesWeHack) — 1 domain/URL
 - Pine Labs Bug Bounty Program (BB - YesWeHack) — 5 domains/URLs
 Total: 6 domains/URLs
-- HackerOne: check failed (9 handles errored: prism_vdp common_codes omarchy coindcx_vdp gcash_vdp aegean_airlines_vdp fiserv cbre clarivate ); assets from it may be missing.
 
 ### 2026-12-27
 - GMGN Web & Mobile (BB - HackenProof) — 1 domain/URL, 1 Wildcard
