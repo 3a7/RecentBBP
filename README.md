@@ -21,6 +21,7 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-28
 No new assets.
+- HackerOne: check failed (4 handles errored: ruby hyatt cbre fiserv ); assets from it may be missing.
 
 ### 2026-12-27
 - GMGN Web & Mobile (BB - HackenProof) — 1 domain/URL, 1 Wildcard
