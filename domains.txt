@@ -5937,3 +5937,10 @@ https://springboard-growthx.prod.pinelabs.com
 https://springboard.pinelabs.com
 https://springboardmdp.pinelabs.com
 https://one.pinelabs.com
+https://marketplace.atlassian.com/apps/1211199/pocketquery-connect-sql-databases-rest-in-confluence?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1213057/lively-blogs-dynamic-news-and-feeds-for-confluence?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1214272/task-reminder-slack-mail-notifications-for-confluence?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1217917/page-branching-agile-editing-merging-for-confluence?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1218275/diary-team-journal-for-confluence?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1224660/link-management-broken-link-detection-bulk-editing?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1224662/usage-statistics-analyze-activity-data-for-confluence?hosting=cloud&tab=overview

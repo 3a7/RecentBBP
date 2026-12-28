@@ -22,7 +22,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 ### 2026-12-28
 - VFS Global Bug Bounty Program (BB - YesWeHack) — 1 domain/URL
 - Pine Labs Bug Bounty Program (BB - YesWeHack) — 5 domains/URLs
-Total: 6 domains/URLs
+- Lively Apps GmbH - marketplace Bug Bounty Program  (BB - Bugcrowd) — 7 domains/URLs
+Total: 13 domains/URLs
 
 ### 2026-12-27
 - GMGN Web & Mobile (BB - HackenProof) — 1 domain/URL, 1 Wildcard
