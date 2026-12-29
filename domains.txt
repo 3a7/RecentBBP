@@ -5944,3 +5944,4 @@ https://marketplace.atlassian.com/apps/1217917/page-branching-agile-editing-merg
 https://marketplace.atlassian.com/apps/1218275/diary-team-journal-for-confluence?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1224660/link-management-broken-link-detection-bulk-editing?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1224662/usage-statistics-analyze-activity-data-for-confluence?hosting=cloud&tab=overview
+*.the-academyofhair.com
