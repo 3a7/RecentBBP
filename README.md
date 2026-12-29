@@ -22,7 +22,8 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 ### 2026-12-29
 - Henkel (VDP - HackerOne) — 1 Wildcard
 - Basecamp (BB - HackerOne) — 1 domain/URL
-Total: 1 domain/URL, 1 Wildcard
+- AWS VDP (VDP - HackerOne) — 1 domain/URL
+Total: 2 domains/URLs, 1 Wildcard
 
 ### 2026-12-28
 - VFS Global Bug Bounty Program (BB - YesWeHack) — 1 domain/URL

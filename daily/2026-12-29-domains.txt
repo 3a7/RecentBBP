@@ -1,2 +1,3 @@
 *.the-academyofhair.com
 mcp.basecamp.com
+http://github.com/aws-bench/*

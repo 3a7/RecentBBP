@@ -1,3 +1,4 @@
 {"asset":"*.the-academyofhair.com","type":"wildcard","program":"Henkel","handle":"henkel_vdp","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/henkel_vdp","bounty":false,"first_seen":"2026-12-29T05:50:01Z"}
 {"run":"2026-12-29T12:49:47Z","platform":"HackerOne","error":"1 handles errored: fiserv "}
 {"asset":"mcp.basecamp.com","type":"domain","program":"Basecamp","handle":"basecamp","platform":"HackerOne","kind":"BB","url":"https://hackerone.com/basecamp","bounty":true,"first_seen":"2026-12-29T18:51:24Z"}
+{"asset":"http://github.com/aws-bench/*","type":"wildcard","program":"AWS VDP","handle":"aws_vdp","platform":"HackerOne","kind":"VDP","url":"https://hackerone.com/aws_vdp","bounty":false,"first_seen":"2026-12-29T21:50:32Z"}

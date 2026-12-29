@@ -5946,3 +5946,4 @@ https://marketplace.atlassian.com/apps/1224660/link-management-broken-link-detec
 https://marketplace.atlassian.com/apps/1224662/usage-statistics-analyze-activity-data-for-confluence?hosting=cloud&tab=overview
 *.the-academyofhair.com
 mcp.basecamp.com
+http://github.com/aws-bench/*
