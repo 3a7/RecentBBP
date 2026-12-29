@@ -1,1 +1,2 @@
 *.the-academyofhair.com
+mcp.basecamp.com
