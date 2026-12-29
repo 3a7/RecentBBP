@@ -19,6 +19,9 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 - `state/*.txt` — per-platform snapshots used for diffing (HackenProof).
 - This README's log below — one dated entry per run, newest first, listing each program and how many assets it contributed (no asset values here; see the .txt files for those).
 
+### 2026-12-29
+No new assets.
+
 ### 2026-12-28
 - VFS Global Bug Bounty Program (BB - YesWeHack) — 1 domain/URL
 - Pine Labs Bug Bounty Program (BB - YesWeHack) — 5 domains/URLs
