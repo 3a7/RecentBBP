@@ -21,7 +21,6 @@ HackerOne, Intigriti, YesWeHack, Bugcrowd, Immunefi, HackenProof.
 
 ### 2026-12-30
 No new assets.
-- HackerOne: check failed (1 handles errored: hpe_vdp ); assets from it may be missing.
 
 ### 2026-12-29
 - Henkel (VDP - HackerOne) — 1 Wildcard
